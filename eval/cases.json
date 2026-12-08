@@ -1,0 +1,12 @@
+[
+  {"question": "How many days of annual leave do employees get?", "expected_chunk": "leave-policy.md#0", "expected_facts": ["28 days"]},
+  {"question": "Until when can unused leave be carried over?", "expected_chunk": "leave-policy.md#1", "expected_facts": ["31 March"]},
+  {"question": "When do I need a medical certificate?", "expected_chunk": "leave-policy.md#2", "expected_facts": ["third day"]},
+  {"question": "What do I do if the password portal is unavailable?", "expected_chunk": "it-support.md#0", "expected_facts": ["ticket"]},
+  {"question": "How long does delivery of a new laptop take?", "expected_chunk": "it-support.md#1", "expected_facts": ["5 working days"]},
+  {"question": "Is VPN required for remote work?", "expected_chunk": "it-support.md#2", "expected_facts": ["two-factor"]},
+  {"question": "Which AI use cases are high risk?", "expected_chunk": "ai-use-cases.md#1", "expected_facts": ["recruiting"]},
+  {"question": "How long are prompts of pilots logged?", "expected_chunk": "ai-use-cases.md#2", "expected_facts": ["90 days"]},
+  {"question": "Within how many days do I submit an expense report?", "expected_chunk": "travel-expenses.md#1", "expected_facts": ["30 days"]},
+  {"question": "What is the meal allowance for a full travel day?", "expected_chunk": "travel-expenses.md#1", "expected_facts": ["28 EUR"]}
+]
