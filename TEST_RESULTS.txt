@@ -1,0 +1,28 @@
+test_answer_has_citation_and_fact (test_kagent.AgentTests) ... ok
+test_step_limit (test_kagent.AgentTests) ... ok
+test_ticket_tool_is_called_and_written (test_kagent.AgentTests) ... ok
+test_ticket_wording_does_not_hijack_search (test_kagent.AgentTests) ... ok
+test_unknown_question_says_not_found (test_kagent.AgentTests) ... ok
+test_unknown_tool_is_reported_not_crashing (test_kagent.AgentTests) ... ok
+test_heading_with_text_in_same_block (test_kagent.ChunkingTests) ... ok
+test_sample_documents_load (test_kagent.ChunkingTests) ... ok
+test_title_and_paragraphs (test_kagent.ChunkingTests) ... ok
+test_ask_and_register (test_kagent.CliTests) ... ok
+test_answers_pass_all_checks (test_kagent.EvaluationTests) ... ok
+test_grounding_check_catches_invented_answer (test_kagent.EvaluationTests) ... ok
+test_retrieval_metrics (test_kagent.EvaluationTests) ... ok
+test_personal_data_external_model_flagged (test_kagent.GovernanceTests) ... ok
+test_plain_summary_is_limited (test_kagent.GovernanceTests) ... ok
+test_recruiting_is_high_risk (test_kagent.GovernanceTests) ... ok
+test_openai_client_parsing_with_fake_http (test_kagent.LLMClientTests) ... ok
+test_openai_client_requires_key (test_kagent.LLMClientTests) ... ok
+test_parse_free_text_becomes_final (test_kagent.LLMClientTests) ... ok
+test_parse_plain_json_and_fence (test_kagent.LLMClientTests) ... ok
+test_leave_question_finds_leave_chunk (test_kagent.RetrieverTests) ... ok
+test_no_match_returns_empty (test_kagent.RetrieverTests) ... ok
+test_scores_sorted (test_kagent.RetrieverTests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.004s
+
+OK
